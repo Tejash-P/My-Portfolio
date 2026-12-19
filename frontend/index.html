@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#6d4fd6" />
+    <title>Tejash Patle | Portfolio</title>
+    <meta
+      name="description"
+      content="A responsive and animated portfolio for Tejash Patle, a IT Engineer focused on AI, web development, and problem solving."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/enhance.css" />
+    <link rel="stylesheet" href="css/lavender.css" />
+    <link rel="stylesheet" href="css/gooey-nav.css" />
+    <link rel="stylesheet" href="css/loader.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
+  </head>
+  <body>
+    <div id="door-loader">
+      <div class="ld-sky" aria-hidden="true"></div>
+      <div class="ld-stars" aria-hidden="true"></div>
+      <div class="ld-city" aria-hidden="true"></div>
+      <div class="ld-road" aria-hidden="true">
+        <div class="ld-plane"><span class="ld-edge l"></span><span class="ld-edge r"></span><span class="ld-lane"></span></div>
+      </div>
+      <div class="ld-lamps" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i></div>
+      <div class="ld-lead" aria-hidden="true"><b></b><b></b></div>
+      <div class="ld-beams" aria-hidden="true"></div>
+      <div class="ld-vignette" aria-hidden="true"></div>
+      <div class="ld-flash" aria-hidden="true"></div>
+
+      <div class="ld-title">
+        <h1>Welcoming you</h1>
+        <p>Loading Portfolio...</p>
+      </div>
+
+      <div class="ld-hud" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><defs><linearGradient id="ldg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#93c5fd"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f0abfc"/></linearGradient></defs><circle class="ld-track" cx="60" cy="60" r="45"/><circle class="ld-arc" cx="60" cy="60" r="45"/></svg>
+        <div class="ld-read"><b data-speed>0</b><small>KM/H</small><em data-pct>0%</em></div>
+      </div>
+
+      <button id="car-sound-toggle" class="car-sound-toggle" type="button" aria-pressed="false" hidden>Enable car sound</button>
+      <audio id="car-engine-audio" src="assets/audio/ElevenLabs_Distinctive_exhaust_crackle,_race_car_boosting_on_the_track.mp3" preload="auto" loop></audio>
+      <div class="loader-progress" aria-hidden="true"></div>
+    </div>
+    <div id="portfolio-content">
+      <div class="page-noise" aria-hidden="true"></div>
+      <div class="page-glow page-glow-left" aria-hidden="true"></div>
+      <div class="page-glow page-glow-right" aria-hidden="true"></div>
+
+      <header class="topbar shell">
+        <a class="brand" href="#home" aria-label="Tejash.dev home">
+          Portfolio
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+
+        <div id="gooey-root" class="gooey-host"></div>
+
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a class="is-active" href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a href="#achievements">Achievements</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <button
+          class="theme-toggle"
+          id="theme-toggle"
+          type="button"
+          aria-label="Switch to night theme"
+          aria-pressed="false"
+        >
+          <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.6 8.6 0 1 0 20.2 15.1Z" />
+          </svg>
+          <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" />
+          </svg>
+        </button>
+
+      </header>
+
+      <main id="home" class="shell">
+        <section class="hero section" data-reveal>
+          <div class="hero-copy">
+            <h1>Tejash <span>Patle</span></h1>
+
+            <p class="role">
+              <span id="typing-text"></span>
+              <span class="caret" aria-hidden="true"></span>
+            </p>
+
+            <p class="hero-text">
+              I love turning ideas into real-world solutions through code.<br>
+              Passionate about
+              <strong>AI</strong>, <strong>Web Development</strong> and
+              <strong>Problem Solving</strong>.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">
+                <span>View My Work</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M5 12h14m-6-6 6 6-6 6"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.9"
+                  />
+                </svg>
+              </a>
+              <a class="btn btn-secondary" href="#contact">
+                <span>Contact Me</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9A2.5 2.5 0 0 1 17.5 19h-11A2.5 2.5 0 0 1 4 16.5v-9Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                  />
+                  <path
+                    d="m6.5 8 5.5 4 5.5-4"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.7"
+                  />
+                </svg>
+              </a>
+            </div>
+
+            <div class="social-block">
+              <p>Connect with me</p>
+              <div class="social-list">
+                <a
+                  class="social-btn"
+                  href="https://www.linkedin.com/in/tejash-patle-b609a8389"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="LinkedIn"
+                  ><img src="assets/images/linkedin.png" alt="LinkedIn"
+                /></a>
+                <a
+                  class="social-btn"
+                  href="https://www.instagram.com/itz_tejash_18?igsh=MW4xbWlndDd5cjNz"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Instagram"
+                  ><img src="assets/images/instagram.png" alt="Instagram"
+                /></a>
+                <a
+                  class="social-btn"
+                  href="mailto:t436628@gmail.com"
+                  aria-label="Email"
+                  ><img src="assets/images/gmail.png" alt="Email"
+                /></a>
+                <a
+                  class="social-btn"
+                  href="https://github.com/Tejash-P"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="GitHub"
+                >
+                  <img src="assets/images/github.png" alt="GitHub"
+                /></a>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="hero-visual"
+            aria-label="Portrait illustration of Tejash Patle"
+          >
+            <div class="hero-visual-glow" aria-hidden="true"></div>
+            <div class="hero-spark-layer" aria-hidden="true">
+              <span class="spark spark-1"></span>
+              <span class="spark spark-2"></span>
+              <span class="spark spark-3"></span>
+              <span class="spark spark-4"></span>
+              <span class="spark spark-5"></span>
+              <span class="spark spark-6"></span>
+            </div>
+            <div class="hero-photo-frame">
+              <img
+                src="assets/images/profile.png"
+                alt="Tejash Patle portrait illustration with glowing coding icons"
+              />
+            </div>
+          </div>
+        </section>
+
+        <section id="achievements" class="stats section" data-reveal>
+          <article class="stat-card">
+            <span class="stat-icon stat-purple" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9A2.5 2.5 0 0 1 17.5 19h-11A2.5 2.5 0 0 1 4 16.5v-9Z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                />
+                <path
+                  d="M4 8.5h16"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                />
+              </svg>
+            </span>
+            <div>
+              <strong
+                ><span class="count" data-target="10" data-suffix="+"
+                  >0</span
+                ></strong
+              >
+              <span>Projects Completed</span>
+            </div>
+          </article>
+
+          <article class="stat-card">
+            <span class="stat-icon stat-green" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M6 17h2.5l2.7-7.2 2.6 5 1.8-3.3H18"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M4 19h16"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </span>
+            <div>
+              <strong
+                ><span class="count" data-target="250" data-suffix="+"
+                  >0</span
+                ></strong
+              >
+              <span>DSA Problems Solved</span>
+            </div>
+          </article>
+
+          <article class="stat-card">
+            <span class="stat-icon stat-blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M7 18a5 5 0 1 1 10 0"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M12 3v5m-4 0h8"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M6 7h12v4a6 6 0 0 1-12 0V7Z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            <div>
+              <strong
+                ><span class="count" data-target="3" data-suffix="+"
+                  >0</span
+                ></strong
+              >
+              <span>Hackathons Participated</span>
+            </div>
+          </article>
+
+          <article class="stat-card">
+            <span class="stat-icon stat-pink" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M6 4h12v3a6 6 0 0 1-12 0V4Z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M12 13v4m-4 0h8"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M8 17h8"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </span>
+            <div>
+              <strong
+                ><span class="count" data-target="5" data-suffix="+"
+                  >0</span
+                ></strong
+              >
+              <span>Certificates Earned</span>
+            </div>
+          </article>
+        </section>
+
+        <section id="about" class="about section" data-reveal>
+          <div class="info-panel">
+            <article class="info-row">
+              <span class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M4 8h16v10H4z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M4 8l8 6 8-6"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
+              <div>
+                <h3>Education</h3>
+                <p>Government College of Engineering Aurangabad</p>
+                <p>B.Tech in Information Technology</p>
+                <p>2024 - 2028</p>
+              </div>
+            </article>
+
+            <article class="info-row">
+              <span class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 21s6-5.1 6-11a6 6 0 1 0-12 0c0 5.9 6 11 6 11Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                  <circle
+                    cx="12"
+                    cy="10"
+                    r="2.1"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                  />
+                </svg>
+              </span>
+              <div>
+                <h3>Location</h3>
+                <p>Chhatrapati Sambhajinagar , India</p>
+              </div>
+            </article>
+
+            <article class="info-row">
+              <span class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9A2.5 2.5 0 0 1 17.5 19h-11A2.5 2.5 0 0 1 4 16.5v-9Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                  />
+                  <path
+                    d="m6.5 8 5.5 4 5.5-4"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.7"
+                  />
+                </svg>
+              </span>
+              <div>
+                <h3>Email</h3>
+                <p>t436628@gmail.com</p>
+              </div>
+            </article>
+
+            <article class="info-row">
+              <span class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M6.7 4.5c.4-.4 1-.4 1.4 0l2.1 2.1c.4.4.4 1 0 1.4l-1.2 1.2a1 1 0 0 0-.1 1.3 15.7 15.7 0 0 0 4.6 4.6 1 1 0 0 0 1.3-.1l1.2-1.2c.4-.4 1-.4 1.4 0l2.1 2.1c.4.4.4 1 0 1.4l-1 1a3 3 0 0 1-3.3.7c-3.1-1.2-6.6-4.7-7.8-7.8a3 3 0 0 1 .7-3.3l1-1Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
+              <div>
+                <h3>Phone</h3>
+                <p>7498886372</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="timeline" class="timeline section" data-reveal>
+          <div class="section-header">
+            <div>
+              <p class="section-tag">Timeline</p>
+              <h2>My journey so far...</h2>
+            </div>
+          </div>
+
+          <div class="timeline-grid">
+            <article class="timeline-card">
+              <span class="timeline-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 21s6-5.1 6-11a6 6 0 1 0-12 0c0 5.9 6 11 6 11Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                  <circle
+                    cx="12"
+                    cy="10"
+                    r="2.1"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                  />
+                </svg>
+              </span>
+              <div>
+                <p class="timeline-year">2022</p>
+                <h3>10th class</h3>
+                <p>Completed my 10th class from St. Claret School (CBSE) , Butibori , Nagpur</p>
+              </div>
+            </article>
+
+            <article class="timeline-card">
+              <span class="timeline-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M4 8h16v10H4z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M4 8l8 6 8-6"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
+              <div>
+                <p class="timeline-year">2024</p>
+                <h3>12th class</h3>
+                <p>Completed my 12th class from The Royal Gondwana (CBSE) , khapri , Nagpur.</p>
+              </div>
+            </article>
+
+            <article class="timeline-card">
+              <span class="timeline-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 21s6-5.1 6-11a6 6 0 1 0-12 0c0 5.9 6 11 6 11Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                  <circle
+                    cx="12"
+                    cy="10"
+                    r="2.1"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                  />
+                </svg>
+              </span>
+              <div>
+              <div>
+                <p class="timeline-year">2024</p>
+                <h3>Started my engineering journey</h3>
+                <p>Began my B.Tech in Information Technology at Government College of Engineering, Aurangabad.</p>
+              </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="experience" class="experience section" data-reveal>
+          <div class="section-header">
+            <div>
+              <h2>Some of my favourite moments</h2>
+            </div>
+          </div>
+
+          <div class="experience-grid">
+            <figure class="experience-card">
+              <img
+                src="assets/images/memo1.png"
+                alt="Its me receiving recognition at a college event"
+                loading="lazy"
+              />
+              <figcaption>
+                <h3>A moment of recognition</h3>
+                <p>1st Rank in my first Year</p>
+              </figcaption>
+            </figure>
+
+            <figure class="experience-card">
+              <img
+                src="assets/images/memo2.png"
+                alt="Its me hosting a college event on stage"
+                loading="lazy"
+              />
+              <figcaption>
+                <h3>Taking the stage</h3>
+                <p>Hosting and presenting at a campus event.</p>
+              </figcaption>
+            </figure>
+
+            <figure class="experience-card">
+              <img
+                src="assets/images/memo3.png"
+                alt="Its me and fellow students showcasing WINGS 2026"
+                loading="lazy"
+              />
+              <figcaption>
+                <h3>WINGS 2026</h3>
+                <p>Leading marketing efforts in the Nagpur region.</p>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="services" class="services section" data-reveal>
+          <div class="section-header"><div><p class="section-tag">What I do</p><h2>Ideas, built end to end</h2></div></div>
+          <div class="svc-grid">
+            <article class="svc"><span class="svc-ico">✦</span><h3>AI-powered apps</h3><p>I add AI to real products, such as threat detection in Safeguard AI and data queries in SAT Query AI.</p></article>
+            <article class="svc"><span class="svc-ico">◈</span><h3>Web development</h3><p>Responsive full-stack apps with React, Node.js, MongoDB and PostgreSQL, deployed on Vercel.</p></article>
+            <article class="svc"><span class="svc-ico">◎</span><h3>Problem solving</h3><p>250+ DSA problems solved, which helps me write code that is clear, fast and easy to maintain.</p></article>
+          </div>
+        </section>
+
+        <section id="projects" class="projects section" data-reveal>
+          <div class="section-header">
+            <div>
+              <p class="section-tag">Featured Projects</p>
+              <h2>Some of my recent work</h2>
+            </div>
+            <a class="text-link" href="https://github.com/Tejash-P?tab=repositories" target="_blank" rel="noopener noreferrer">
+              View All Projects
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M5 12h14m-6-6 6 6-6 6"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.9"
+                />
+              </svg>
+            </a>
+          </div>
+
+          <div class="project-grid">
+            <a class="project-link" data-cats="ai"
+              href="https://p1-4ov8.onrender.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open Safeguard AI project"
+            >
+              <figure class="project-card">
+                <img src="assets/images/project-1.png" alt="Safeguard AI" />
+                <figcaption>
+                  <h3>Safeguard AI</h3>
+                  <p>
+                    Public safety application that uses AI to detect and report
+                    potential threats in real-time, enhancing community security.
+                  </p>
+                </figcaption>
+              </figure>
+            </a>
+
+            <a class="project-link" data-cats="python"
+              href="PASTE_PROJECT_2_LINK_HERE"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open Voice Task Manager project"
+            >
+              <figure class="project-card">
+                <img src="assets/images/project-2.png" alt="Voice Task Manager" />
+                <figcaption>
+                  <h3>Voice Task Manager</h3>
+                  <p>
+                    A python GUI based Smart productivity project that lets users create and manage tasks using voice commands and also using the text inputs.
+                  </p>
+                </figcaption>
+              </figure>
+            </a>
+
+            <a class="project-link" data-cats="web ai"
+              href="https://expenz-xfxf.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open SmartExpense project"
+            >
+              <figure class="project-card">
+                <img src="assets/images/project-3.png" alt="SmartExpense" />
+                <figcaption>
+                  <h3>SmartExpense</h3>
+                  <p>
+                    An application that scans digital receipts with autofilling information and sends
+                    for approval to the manager and also maintains a record of all
+                    the receipts in the database.
+                  </p>
+                </figcaption>
+              </figure>
+            </a>
+
+            <a class="project-link" data-cats="web"
+              href="https://engineer-fruit-wala.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open Engineer Fruit Wala project"
+            >
+              <figure class="project-card">
+                <img src="assets/images/project-4.png" alt="Engineer Fruit Wala" />
+                <figcaption>
+                  <h3>Engineer Fruit Wala</h3>
+                  <p>E-commerce platform for selling fresh fruits</p>
+                </figcaption>
+              </figure>
+            </a>
+
+            <a class="project-link" data-cats="web"
+              href="https://blusippwater.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open Blusipp Water project"
+            >
+              <figure class="project-card">
+                <img src="assets/images/project-5.png" alt="Blusipp Water" />
+                <figcaption>
+                  <h3>Blusipp Water</h3>
+                  <p>
+                    Brand landing page and for placing order.
+                  </p>
+                </figcaption>
+              </figure>
+            </a>
+            
+            <a class="project-link" data-cats="web ai"
+              href="https://task-flow-ai-rose.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Taskflow project"
+            >
+              <figure class="project-card">
+                <img src="assets/images/project-6.png" alt="Taskflow" />
+                <figcaption>
+                  <h3>Taskflow</h3>
+                  <p>
+                    Project management application that helps teams organize and track their tasks efficiently.
+                  </p>
+                </figcaption>
+              </figure>
+            </a>
+
+            <a class="project-link" data-cats="ai web"
+              href="https://sat-query-ai-beta.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="SAT Query AI project"
+            >
+              <figure class="project-card">
+                <img src="assets/images/project-7.png" alt="SAT Query AI" />
+                <figcaption>
+                  <h3>SAT Query AI</h3>
+                  <p>
+                    AI-powered platform for querying and analyzing SAT data.
+                  </p>
+                </figcaption>
+              </figure>
+            </a>
+
+                  </p>
+                </figcaption>
+              </figure>
+            </a>
+          </div>
+          
+        </section>
+
+        <section id="skills" class="skills section" data-reveal>
+          <div class="section-header">
+            <div>
+              <p class="section-tag">My Skills</p>
+              <h2>Technologies I work with</h2>
+            </div>
+          </div>
+
+          <div class="skill-stack" data-skill-stack>
+            <div class="skill-stack-controls">
+              <p class="skill-stack-hint" id="skill-stack-hint">
+                Pick up a technology and move it around. Use the arrow keys after pressing Space.
+              </p>
+              <button class="skill-stack-reset" type="button" data-stack-reset>
+                Reset stack
+              </button>
+            </div>
+
+            <div
+              class="skill-grid"
+              data-skill-stage
+              role="group"
+              aria-label="Interactive technology stack"
+              aria-describedby="skill-stack-hint"
+            >
+              <article class="skill-card skill-html">
+                <span class="skill-stack-icon" aria-hidden="true">
+                  <i class="devicon-html5-plain colored"></i>
+                </span>
+                <strong>HTML</strong>
+              </article>
+
+              <article class="skill-card skill-css">
+                <span class="skill-stack-icon" aria-hidden="true">
+                  <i class="devicon-css3-plain colored"></i>
+                </span>
+                <strong>CSS</strong>
+              </article>
+
+              <article class="skill-card skill-js">
+                <span class="skill-stack-icon" aria-hidden="true">
+                  <i class="devicon-javascript-plain colored"></i>
+                </span>
+                <strong>JavaScript</strong>
+              </article>
+
+              <article class="skill-card skill-react">
+                <span class="skill-stack-icon" aria-hidden="true">
+                  <i class="devicon-react-original colored"></i>
+                </span>
+                <strong>React</strong>
+              </article>
+
+              <article class="skill-card skill-node">
+                <span class="skill-stack-icon" aria-hidden="true">
+                  <i class="devicon-nodejs-plain colored"></i>
+                </span>
+                <strong>Node.js</strong>
+              </article>
+
+              <article class="skill-card skill-python">
+                <span class="skill-stack-icon" aria-hidden="true">
+                  <i class="devicon-python-plain colored"></i>
+                </span>
+                <strong>Python</strong>
+              </article>
+
+              <article class="skill-card skill-mongo">
+                <span class="skill-stack-icon" aria-hidden="true">
+                  <i class="devicon-mongodb-plain colored"></i>
+                </span>
+                <strong>MongoDB</strong>
+              </article>
+
+              <article class="skill-card skill-postgresql">
+                <span class="skill-stack-icon" aria-hidden="true">
+                  <i class="devicon-postgresql-plain colored"></i>
+                </span>
+                <strong>PostgreSQL</strong>
+              </article>
+
+              <article class="skill-card skill-github">
+                <span class="skill-stack-icon" aria-hidden="true">
+                  <i class="devicon-github-plain colored"></i>
+                </span>
+                <strong>GitHub</strong>
+              </article>
+
+              <article class="skill-card skill-vs">
+                <span class="skill-stack-icon" aria-hidden="true">
+                  <i class="devicon-vscode-plain colored"></i>
+                </span>
+                <strong>VS Code</strong>
+              </article>
+
+              <article class="skill-card skill-vercel">
+                <span class="skill-stack-icon" aria-hidden="true">
+                  <i class="devicon-vercel-plain colored"></i>
+                </span>
+                <strong>Vercel</strong>
+              </article>
+            </div>
+            <p class="skill-stack-status" data-stack-status role="status" aria-live="polite"></p>
+          </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+          <div class="contact-container">
+            <div class="contact-card info-card">
+              <h2>Get In Touch</h2>
+              <p>
+                Feel free to reach out for collaborations, projects, or
+                opportunities.
+              </p>
+
+              <div class="info-item">
+                <a href="mailto:t436628@gmail.com">t436628@gmail.com</a>
+              </div>
+
+              <div class="info-item">
+                <a href="tel:+917498886372">+91 7498886372</a>
+              </div>
+
+              <div class="info-item">
+                <p>Chhatrapati Sambhajinagar, India</p>
+              </div>
+            </div>
+
+            <div class="contact-card form-card">
+              <form
+                id="contact-form"
+              >
+                <div class="input-group">
+                  <input
+                    type="text"
+                    name="name"
+                    placeholder="Your Name"
+                    required
+                  />
+                </div>
+
+                <div class="input-group">
+                  <input
+                    type="email"
+                    name="email"
+                    placeholder="Your Email"
+                    required
+                  />
+                </div>
+
+                <div class="input-group">
+                  <textarea
+                    name="message"
+                    rows="6"
+                    placeholder="Your Message"
+                    required
+                  ></textarea>
+                </div>
+
+                <button type="submit">
+                  <span>Send Message</span>
+                  <span class="arrow">→</span>
+                </button>
+                <p class="form-status" role="status" aria-live="polite"></p>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="shell-footer">
+        <p>Designed and built by Tejash Patle with ❤️</p>
+      </footer>
+    </div>
+    <script src="js/script.js"></script>
+    <script src="js/loader.js"></script>
+    <script src="js/enhance.js"></script>
+    <script src="js/enhance2.js"></script>
+    <script src="js/gooey-nav.js"></script>
+  </body>
+</html>
